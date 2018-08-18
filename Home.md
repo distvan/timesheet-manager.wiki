@@ -13,7 +13,8 @@ Use Cases:
   * list any own working time  
 
 * Manager can:
-  * add/delete any user
+  * login into the system
+  * add/inactivate any user
   * list working time of users
   * add new project or inactivate old projects
   * list working times
