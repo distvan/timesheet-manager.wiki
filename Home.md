@@ -23,3 +23,5 @@ Use Cases:
 
 See the UML diagram in the doc folder of the project
 
+![Use Case Diagram](https://github.com/distvan/timesheet-manager/blob/master/doc/uml-use-case-diagram.png)
+
