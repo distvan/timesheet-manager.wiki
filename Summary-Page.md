@@ -1,0 +1,1 @@
+![Summary Page](https://github.com/distvan/timesheet-manager/blob/master/doc/summary-page.png)
