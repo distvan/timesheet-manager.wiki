@@ -1,0 +1,1 @@
+![Dashboard Page](https://github.com/distvan/timesheet-manager/blob/master/doc/dashboard-page.png)
