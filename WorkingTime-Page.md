@@ -1,0 +1,1 @@
+![Working Time](https://github.com/distvan/timesheet-manager/blob/master/doc/working-time-page.png)
